@@ -4,7 +4,6 @@
 [![brugopen](https://github.com/jhoek/kibitzr/actions/workflows/brugopen.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/brugopen.yml)
 [![debedrijfskantine](https://github.com/jhoek/kibitzr/actions/workflows/debedrijfskantine.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/debedrijfskantine.yml)
 [![debetrouwbaremannetjes](https://github.com/jhoek/kibitzr/actions/workflows/debetrouwbaremannetjes.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/debetrouwbaremannetjes.yml)
-[![deelementen](https://github.com/jhoek/kibitzr/actions/workflows/deelementen.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/deelementen.yml)
 [![delaatstebladzijde](https://github.com/jhoek/kibitzr/actions/workflows/delaatstebladzijde.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/delaatstebladzijde.yml)
 [![dirkjan](https://github.com/jhoek/kibitzr/actions/workflows/dirkjan.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/dirkjan.yml)
 [![dolfjansen](https://github.com/jhoek/kibitzr/actions/workflows/dolfjansen.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/dolfjansen.yml)
