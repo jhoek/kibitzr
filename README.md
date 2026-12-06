@@ -71,5 +71,4 @@
 [![weather2](https://github.com/jhoek/kibitzr/actions/workflows/weather2.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/weather2.yml)
 [![weekendwijsheid](https://github.com/jhoek/kibitzr/actions/workflows/weekendwijsheid.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/weekendwijsheid.yml)
 [![weekuit](https://github.com/jhoek/kibitzr/actions/workflows/weekuit.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/weekuit.yml)
-[![youp](https://github.com/jhoek/kibitzr/actions/workflows/youp.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/youp.yml)
 [![zomeravondgesprek](https://github.com/jhoek/kibitzr/actions/workflows/zomeravondgesprek.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/zomeravondgesprek.yml)
