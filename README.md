@@ -26,7 +26,6 @@
 [![jamalouariachi](https://github.com/jhoek/kibitzr/actions/workflows/jamalouariachi.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/jamalouariachi.yml)
 [![jannetjekoelewijn](https://github.com/jhoek/kibitzr/actions/workflows/jannetjekoelewijn.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/jannetjekoelewijn.yml)
 [![japked](https://github.com/jhoek/kibitzr/actions/workflows/japked.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/japked.yml)
-[![jipvandentoorn](https://github.com/jhoek/kibitzr/actions/workflows/jipvandentoorn.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/jipvandentoorn.yml)
 [![kamagurka](https://github.com/jhoek/kibitzr/actions/workflows/kamagurka.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/kamagurka.yml)
 [![lenmunnik](https://github.com/jhoek/kibitzr/actions/workflows/lenmunnik.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/lenmunnik.yml)
 [![levennadedood](https://github.com/jhoek/kibitzr/actions/workflows/levennadedood.yml/badge.svg)](https://github.com/jhoek/kibitzr/actions/workflows/levennadedood.yml)
